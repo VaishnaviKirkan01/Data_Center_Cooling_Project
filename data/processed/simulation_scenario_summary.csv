@@ -1,0 +1,5 @@
+scenario_type,total_windows,degraded_windows,degradation_rate
+gradual,2100,1262,60.09523809523809
+recovery,2100,1070,50.95238095238095
+stable,2100,0,0.0
+sudden,2100,1523,72.52380952380952
