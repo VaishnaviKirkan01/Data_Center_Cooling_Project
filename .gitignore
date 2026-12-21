@@ -1,0 +1,43 @@
+# Environment variables
+.env
+.env.*
+
+# Virtual environments
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Databases
+*.db
+
+# Backup files
+*.backup
+
+# Archives
+*.zip
+# Node.js
+node_modules/
+dist/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Databases
+*.db
+
+# Backups
+*.backup
+
+# Archives
+*.zip

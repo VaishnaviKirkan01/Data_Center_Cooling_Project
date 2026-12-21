@@ -1,0 +1,12 @@
+[
+    "window_number",
+    "f1_change",
+    "prediction_count",
+    "missing_rate",
+    "avg_psi",
+    "max_psi",
+    "prediction_mean",
+    "prediction_std",
+    "low_confidence_rate",
+    "model_age_days"
+]
